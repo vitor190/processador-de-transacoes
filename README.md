@@ -96,8 +96,9 @@ O projeto foi desenvolvido com foco em simplicidade, clareza e separação de re
 
 O sistema percorre todas as transações e:
 
--Soma todas as entradas (entrada)
--Subtrai todas as saídas (saida)
+- Soma todas as entradas (entrada)
+
+- Subtrai todas as saídas (saida)
 
 Resultado: saldo final do usuário
 
