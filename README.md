@@ -139,5 +139,5 @@ ORDER BY valor DESC;
 
 Projeto com foco em lógica de programação, organização de código e boas práticas de desenvolvimento.
 
-
+---
 
